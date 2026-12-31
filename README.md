@@ -20,3 +20,13 @@
     </ul></li>
     <li>Simply copy the import strings from each addon and import them! There shouldn't be any more setup after that</li>
 </ol>
+
+## Import my Green Icons
+
+1. Close WoW completely.
+2. On this page, click ICONS > Download ZIP**, then unzip the file.
+3. Find your WoW folder. In the Battle.net app, select World of Warcraft, click the gear next to **Play**, then click **Show in Explorer**.
+4. Open `_retail_`, then `Interface`. If there's no `Interface` folder, create it.
+5. If you already have an `ICONS` folder there, back it up. Files with the same name will be overwritten.
+6. Copy the `ICONS` folder from the download into `Interface`.
+7. Start WoW.
